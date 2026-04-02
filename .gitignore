@@ -1,7 +1,7 @@
-Set-Content .gitignore ".env
+.env
 __pycache__/
 *.pyc
 *.pyo
 output/
-.DS_Store"
+.DS_Store
 keys/
