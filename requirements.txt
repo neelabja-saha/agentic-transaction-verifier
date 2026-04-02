@@ -1,0 +1,5 @@
+Set-Content requirements.txt "PyJWT
+cryptography
+python-dotenv
+faker
+pytest"
